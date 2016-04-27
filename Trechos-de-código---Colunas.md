@@ -1,0 +1,33 @@
+O site utiliza o [Bootstrap](https://getbootstrap.com) como base para o sistema de grades.
+
+Basicamente ele divide o layout em **12** colunas:
+![12 colunas](http://dev.themeblvd.com/files/2012/08/sidebar-layouts-2.png)
+
+Para criar **2 colunas**, utilize o seguinte:
+
+```  
+   <div class="row">	
+        <div class="col-md-6">
+            Conteúdo da primeira coluna
+        </div>
+        <div class="col-md-6">
+            Conteúdo da segunda coluna
+        </div>
+   </div>
+```
+
+Para criar **3 colunas**, utilize o seguinte:
+
+```  
+   <div class="row">	
+        <div class="col-md-3">
+            Conteúdo da primeira coluna
+        </div>
+        <div class="col-md-3">
+            Conteúdo da segunda coluna
+        </div>
+        <div class="col-md-3">
+            Conteúdo da segunda coluna
+        </div>
+   </div>
+```
