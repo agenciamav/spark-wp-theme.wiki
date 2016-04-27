@@ -1,3 +1,5 @@
+## Colunas
+
 O site utiliza o [Bootstrap](https://getbootstrap.com) como base para o sistema de grades.
 
 Basicamente ele divide o layout em **12** colunas:
