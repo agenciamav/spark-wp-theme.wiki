@@ -22,14 +22,14 @@ Para criar **3 colunas**, utilize o seguinte:
 
 ```  
    <div class="row">	
-        <div class="col-md-3">
+        <div class="col-md-4">
             Conteúdo da primeira coluna
         </div>
-        <div class="col-md-3">
+        <div class="col-md-4">
             Conteúdo da segunda coluna
         </div>
-        <div class="col-md-3">
-            Conteúdo da segunda coluna
+        <div class="col-md-4">
+            Conteúdo da terceira coluna
         </div>
    </div>
 ```
