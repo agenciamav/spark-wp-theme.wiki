@@ -46,3 +46,14 @@ Código:
 ```
 Substitua o trecho **ion-star** pelo ícone desejado.
 Lista de ícones [aqui](http://ionicons.com/) 
+
+*Alterar a cor do ícone:*
+
+Adicione o atributo `style="color: #fff;"` com a cor desejada:
+```
+    <div class="media-left">
+        <div class="icon">
+            <i class="ion-star" style="color: #fff;></i>
+        </div>
+    </div>
+```
