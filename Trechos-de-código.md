@@ -57,3 +57,15 @@ Adicione o atributo `style="color: #fff;"` com a cor desejada:
         </div>
     </div>
 ```
+
+*Alterar a cor de fundo do ícone:*
+
+Adicione o atributo `style="background: black;"` com a cor desejada no elemento de classe **icon**:
+```
+    <div class="media-left">
+        <div class="icon" style="background: black;">
+            <i class="ion-star" style="color: #fff;></i>
+        </div>
+    </div>
+```
+
