@@ -53,7 +53,7 @@ Adicione o atributo `style="color: #fff;"` com a cor desejada:
 ```
     <div class="media-left">
         <div class="icon">
-            <i class="ion-star" style="color: #fff;></i>
+            <i class="ion-star" style="color: #fff;"></i>
         </div>
     </div>
 ```
@@ -64,7 +64,7 @@ Adicione o atributo `style="background: black;"` com a cor desejada no elemento 
 ```
     <div class="media-left">
         <div class="icon" style="background: black;">
-            <i class="ion-star" style="color: #fff;></i>
+            <i class="ion-star" style="color: #fff;"></i>
         </div>
     </div>
 ```
