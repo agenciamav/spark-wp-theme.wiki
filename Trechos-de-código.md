@@ -47,7 +47,7 @@ Código:
 Substitua o trecho **ion-star** pelo ícone desejado.
 Lista de ícones [aqui](http://ionicons.com/) 
 
-*Alterar a cor do ícone:*
+**Alterar a cor do ícone:**
 
 Adicione o atributo `style="color: #fff;"` com a cor desejada:
 ```
@@ -58,7 +58,7 @@ Adicione o atributo `style="color: #fff;"` com a cor desejada:
     </div>
 ```
 
-*Alterar a cor de fundo do ícone:*
+**Alterar a cor de fundo do ícone:**
 
 Adicione o atributo `style="background: black;"` com a cor desejada no elemento de classe **icon**:
 ```
