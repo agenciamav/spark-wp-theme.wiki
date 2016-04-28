@@ -69,3 +69,13 @@ Adicione o atributo `style="background: black;"` com a cor desejada no elemento 
     </div>
 ```
 
+**Alterar tamanho do ícone:**
+
+Adicione o atributo `font-size: 70px;` com o tamanho da fonte desejada no elemento **i**:
+```
+    <div class="media-left">
+        <div class="icon" style="background: black;">
+            <i class="ion-star" style="color: aqua; font-size: 70px;"></i>
+        </div>
+    </div>
+```
