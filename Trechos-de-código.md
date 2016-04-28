@@ -40,8 +40,9 @@ Código:
 ```
     <div class="media-left">
         <div class="icon">
-            <i class="ion-ios-chatboxes-outline"></i>
-	</div>
+            <i class="ion-star"></i>
+        </div>
     </div>
 ```
+Substitua o trecho **ion-star** pelo ícone desejado.
 Lista de ícones [aqui](http://ionicons.com/) 
