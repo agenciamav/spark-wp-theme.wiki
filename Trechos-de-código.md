@@ -33,3 +33,15 @@ Para criar **3 colunas**, utilize o seguinte:
         </div>
    </div>
 ```
+
+### Ícones
+
+Código:
+```
+    <div class="media-left">
+        <div class="icon">
+            <i class="ion-ios-chatboxes-outline"></i>
+	</div>
+    </div>
+```
+Lista de ícones [aqui](http://ionicons.com/) 
